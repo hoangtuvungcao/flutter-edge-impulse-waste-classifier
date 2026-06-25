@@ -3,7 +3,7 @@
 Ứng dụng di động phân loại rác thải thông minh sử dụng trí tuệ nhân tạo (AI) chạy offline trực tiếp trên thiết bị (Edge AI), được xây dựng bằng Flutter kết hợp mô hình học máy được huấn luyện trên nền tảng Edge Impulse (TensorFlow Lite).
 
 <p align="center">
-  <img src="assets/icon/logo_demo.png" width="180" height="180" alt="App Logo" />
+  <img src="assets/icon/app_icon.png" width="180" height="180" alt="App Logo" />
 </p>
 
 ## Các Tính Năng Nổi Bật
@@ -28,16 +28,6 @@
 * AI Platform: Edge Impulse
 * ML Library: TFlite Flutter (Hỗ trợ chạy suy luận mô hình trên thiết bị di động)
 * Camera API: camera và image_picker
-
----
-
-## Demo Giao Diện
-
-*(Hãy cập nhật các hình ảnh chụp màn hình thực tế của bạn tại đây để hiển thị trên Github)*
-
-| Màn Hình Chính | Nhận Diện Live | Kết Quả Phân Loại |
-| :-: | :-: | :-: |
-| <img src="assets/icon/logo_demo.png" width="220" /> | <img src="assets/icon/logo_demo.png" width="220" /> | <img src="assets/icon/logo_demo.png" width="220" /> |
 
 ---
 
